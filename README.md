@@ -1,23 +1,36 @@
- ### Hi! 👋
+ 
 
-<img src="https://raw.githubusercontent.com/arturssmirnovs/arturssmirnovs/master/banner.png" alt="Banner about Arturs Smirnovs">
+Hi there! 👋 I'm Shahd Sadek
 
-I'm Arturs and i'm full stack web / app developer with more then 10 years experience.
-I have been working in various fields, starting from crypto currency, finances and ending with human resources.
-I have always been hard working and goal's focused with proven results.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=35&fontAlignY=35" alt="GitHub Banner">
 
-#### TECH STACK
+I'm Shahd Sadek, a Computer Science student at the Faculty of Computers and Information, Assiut University, Egypt. 🎓
 
-PHP / MYSQL / SOLR / FLUTTER / DART / JS / NODE JS / JQUERY / HTML / CSS / SCSS / LESS / BOOSTRAP / LARAVEL / YII2 / CODIGNITER / UNIX / GITHUB / SVN / APACHE / NGINX / REST API / NATIVE SCRIPT / AZURE / GOOGLE API's
+I'm currently in my second year, passionate about technology, programming, and problem-solving.
 
-##### MOTTO
+I'm always eager to learn new skills, explore different technologies, and build projects that help me grow as a developer.
 
-> When your work speaks for itself, don't interrupt. - Henry J. Kaiser
+💻 TECH STACK
 
-####
+<p align="left"> <img src="https://skillicons.dev/icons?i=cpp,c,java" /> </p>
 
-<a href="https://www.facebook.com/artuurs.smirnovs" target="_blank"><img src="https://raw.githubusercontent.com/arturssmirnovs/arturssmirnovs/master/fb.png" alt="Facebook" width="30"></a>
-<a href="https://twitter.com/artuurssmirnovs" target="_blank"><img src="https://raw.githubusercontent.com/arturssmirnovs/arturssmirnovs/master/tw.png" alt="Twitter" width="30"></a>
-<a href="https://www.instagram.com/arturssmirnovs/" target="_blank"><img src="https://raw.githubusercontent.com/arturssmirnovs/arturssmirnovs/master/ig.png" alt="Instagram" width="30"></a>
-<a href="https://www.linkedin.com/in/art%C5%ABrs-smirnovs-b6399275/" target="_blank"><img src="https://raw.githubusercontent.com/arturssmirnovs/arturssmirnovs/master/in.png" alt="LinkedIn" width="30"></a>
-<a href="https://github.com/arturssmirnovs" target="_blank"><img src="https://raw.githubusercontent.com/arturssmirnovs/arturssmirnovs/master/git.png" alt="GitHub" width="30"></a>
+🌱 CURRENTLY LEARNING
+
+- C++
+- C
+- Java
+- Problem Solving
+- Programming Fundamentals
+
+🎯 MY GOAL
+
+To continuously improve my programming skills, gain practical experience, and become a professional software developer.
+
+✨ MOTTO
+
+"Great things are done by a series of small things brought together." – Vincent van Gogh
+
+📫 CONNECT WITH ME
+
+<p align="left"> <a href="https://www.linkedin.com/in/shahd-sadek-954769423/" target="_blank"> <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/> </a> </p>
+  
